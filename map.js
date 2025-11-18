@@ -6,6 +6,6 @@ console.log(map.get("age"))
 map.delete(1)
 console.log(map.size)
 
-for (const values in map){
+for (const values of map){
     console.log(values)
 }
